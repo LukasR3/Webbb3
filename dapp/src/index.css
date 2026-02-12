@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a1a;
+  --foreground: #ffffff;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top right, #1e1b4b, #0a0a1a);
+  min-height: 100vh;
+}
+
+@theme {
+  --color-bbb-blue: #00a3ff;
+  --color-bbb-yellow: #fde047;
+  --color-bbb-pink: #eb2f96;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    background-color: #f8f8f8;
+    color: #181818;
+  }
+}
